@@ -1,0 +1,19 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+.venv/
+__pycache__/
+*.pyc
+*.so
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+build/
+dist/
+*.egg-info/
+*.ncu-rep
+
+# results/ is deliberately NOT ignored -- benchmark CSVs are committed so the
+# README tables stay reproducible.
+
+# verify/ build products
+verify/*/target/
+verify/route
